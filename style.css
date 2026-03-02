@@ -1,0 +1,351 @@
+/* --- Base Variables & Resets --- */
+:root {
+    --bg-dark: #111827;
+    --primary-blue: #4F46E5;
+    --primary-blue-hover: #4338ca;
+    --text-light: #F9FAFB;
+    --text-dark: #1F2937;
+    --text-muted: #9CA3AF;
+    --yellow-accent: #FBBF24;
+    --card-product: #FFE4D6;
+    --card-ai: #D1F2D0;
+    --card-software: #D0E8FF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: var(--text-dark);
+}
+
+/* --- Buttons --- */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    color: white;
+    padding: 10px 20px;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-blue-hover);
+}
+
+.btn-primary.large {
+    padding: 12px 32px;
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.btn-text {
+    background: transparent;
+    color: var(--text-dark);
+    padding: 10px 20px;
+}
+
+.btn-black {
+    background-color: #000;
+    color: white;
+    padding: 12px 20px;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #D1D5DB;
+    padding: 10px 20px;
+}
+
+.block {
+    width: 100%;
+}
+
+/* --- Header --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo .icon {
+    background: var(--primary-blue);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.desktop-nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin: 0 15px;
+    font-size: 0.95rem;
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 5%;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.eyebrow {
+    color: var(--yellow-accent);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-bottom: 25px;
+    max-width: 90%;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tag {
+    background-color: rgba(255,255,255,0.1);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.hero-form-card {
+    background: white;
+    color: var(--text-dark);
+    padding: 30px;
+    border-radius: 12px;
+    width: 380px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    outline: none;
+}
+
+.phone-input {
+    display: flex;
+    gap: 10px;
+}
+
+.phone-input select {
+    width: 35%;
+}
+
+.disclaimer {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* --- Role Section --- */
+.role-section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.role-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.role-section p {
+    color: var(--text-muted);
+    margin-bottom: 40px;
+}
+
+.role-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: left;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.card ul {
+    list-style-position: inside;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.card-product { background-color: var(--card-product); }
+.card-ai { background-color: var(--card-ai); }
+.card-software { background-color: var(--card-software); }
+
+/* --- Tech Stack Section --- */
+.tech-stack-section {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: #F9FAFB;
+}
+
+.tech-panels {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.tech-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    width: 45%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.tech-panel.next-gen {
+    background-color: #E6F8EC; 
+    border: 1px solid #BFE8CD;
+}
+
+.tech-panel h3 {
+    margin-bottom: 25px;
+}
+
+.grid-icons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.85rem;
+    gap: 10px;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    background-color: #E5E7EB;
+    border-radius: 50%;
+}
+
+.plus-sign {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 900px) {
+    .desktop-nav, .nav-actions {
+        display: none;
+    }
+    
+    .mobile-menu {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-form-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .tech-panels {
+        flex-direction: column;
+    }
+
+    .tech-panel {
+        width: 100%;
+    }
+
+    .grid-icons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+  
